@@ -1,4 +1,6 @@
 # kalkulator.py - Kalkulator sederhana
+from bantuan import format_hasil
+
 
 def tambah(a, b):
     return a + b
@@ -6,4 +8,4 @@ def tambah(a, b):
 
 if __name__ == "__main__":
     print("Kalkulator Sederhana")
-    print("2 + 3 =", tambah(2, 3))
+    print(format_hasil("+", 2, 3, tambah(2, 3)))
