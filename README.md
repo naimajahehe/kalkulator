@@ -10,4 +10,4 @@ python kalkulator.py
 
 ## Fitur
 
-- Tambah, kurang, kali, bagi
+- Tambah, kurang, kali, bagi (uji nol)
