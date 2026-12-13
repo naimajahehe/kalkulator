@@ -12,3 +12,4 @@ python kalkulator.py
 
 - Tambah, kurang, kali, bagi (uji nol)
 - Pangkat (operasi perpangkatan)
+- Modulus dan akar kuadrat
