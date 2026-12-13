@@ -7,3 +7,7 @@ Proyek latihan praktikum Git.
 ```bash
 python kalkulator.py
 ```
+
+## Fitur
+
+- Tambah, kurang, kali, bagi
