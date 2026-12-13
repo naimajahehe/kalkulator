@@ -9,5 +9,13 @@ def pangkat(a, b):
 # Penulis: Muhammad Naim
 
 
+def modulus(a, b):
+    if b == 0:
+        return "Error: modulus dengan nol"
+    return a % b
+
+
 def akar(a):
-    return a ** 0.5
+    if a < 0:
+        return "Error: akar bilangan negatif"
+    return round(a ** 0.5, 2)

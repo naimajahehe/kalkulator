@@ -1,5 +1,5 @@
 # kalkulator.py - Kalkulator sederhana
-from utilitas import format_hasil, pangkat, akar
+from utilitas import format_hasil, pangkat, modulus, akar
 
 
 def tambah(a, b):
@@ -27,4 +27,5 @@ if __name__ == "__main__":
     print(format_hasil("*", 6, 7, kali(6, 7)))
     print(format_hasil("/", 10, 3, bagi(10, 3)))
     print(format_hasil("^", 2, 10, pangkat(2, 10)))
+    print(format_hasil("%", 17, 5, modulus(17, 5)))
     print(format_hasil("sqrt", 16, "", akar(16)))
