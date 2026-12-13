@@ -7,3 +7,7 @@ def format_hasil(operasi, a, b, hasil):
 def pangkat(a, b):
     return a ** b
 # Penulis: Muhammad Naim
+
+
+def akar(a):
+    return a ** 0.5
