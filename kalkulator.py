@@ -6,6 +6,11 @@ def tambah(a, b):
     return a + b
 
 
+def kurang(a, b):
+    return a - b
+
+
 if __name__ == "__main__":
     print("Kalkulator Sederhana")
     print(format_hasil("+", 2, 3, tambah(2, 3)))
+    print(format_hasil("-", 10, 4, kurang(10, 4)))
