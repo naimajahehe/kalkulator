@@ -10,7 +10,14 @@ def kurang(a, b):
     return a - b
 
 
+def bagi(a, b):
+    if b == 0:
+        return "Error: pembagian dengan nol"
+    return a / b
+
+
 if __name__ == "__main__":
     print("Kalkulator Sederhana")
     print(format_hasil("+", 2, 3, tambah(2, 3)))
     print(format_hasil("-", 10, 4, kurang(10, 4)))
+    print(format_hasil("/", 10, 3, bagi(10, 3)))
